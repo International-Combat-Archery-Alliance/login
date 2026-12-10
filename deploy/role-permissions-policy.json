@@ -25,6 +25,15 @@
       "Resource": "*"
     },
     {
+      "Sid": "SamManagedStackReads",
+      "Effect": "Allow",
+      "Action": [
+        "cloudformation:GetTemplate",
+        "cloudformation:DescribeStackResource"
+      ],
+      "Resource": "arn:aws:cloudformation:us-east-1:197461532156:stack/aws-sam-cli-managed-default/*"
+    },
+    {
       "Sid": "SamArtifactsBucket",
       "Effect": "Allow",
       "Action": [
